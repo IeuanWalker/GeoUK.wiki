@@ -7,3 +7,8 @@ LatitudeLongitude latLong = LatitudeLongitude.FromEastingNorthing(eastingNorthin
 ```
 
 ## Latitude/ Longitude to Easting/Northing
+```csharp
+LatitudeLongitude latitudeLongitude  = new LatitudeLongitude(51.474821, -3.1710057);
+
+EastingNorthing latLong = EastingNorthing.FromEastingNorthing(latitudeLongitude.Latitude, latitudeLongitude.Longitude);
+```
